@@ -1,0 +1,8 @@
+{
+  "baseUrl": "https://restful-booker.herokuapp.com",
+  "username": "<set locally>",
+  "password": "<set locally>",
+  "token": "",
+  "bookingId": "",
+  "createdBookingId": ""
+}

@@ -1,0 +1,4 @@
+ID,Type,Title,Environment,Steps,Actual,Expected,Severity,Priority,Evidence,Status
+DATA-CAND-01,Data,Duplicate captured charge rows for booking 2,Provided synthetic PostgreSQL dataset,Run duplicate captured charge audit,Two matching captured charge rows are present in supplied rows,One charge per idempotency/payment reference unless separate legitimate transactions are proven,High,P1,sql/queries.sql plus query output,Needs execution and payment-reference verification
+DATA-CAND-02,Data,Booking references missing room ID 9,Provided synthetic PostgreSQL dataset,Run orphan room audit,Booking 6 references room 9,Room reference should resolve to an existing room,High,P1,sql/queries.sql plus query output,Static dataset candidate
+OBS-ADMIN-01,Observation,Admin login page is reachable,Website recording,Open Admin navigation,Login form is visible,Not applicable; this is not a defect,Info,P3,video/admin-navigation.mp4,Not a bug
